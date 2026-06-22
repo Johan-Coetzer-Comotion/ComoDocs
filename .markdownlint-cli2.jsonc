@@ -1,0 +1,6 @@
+{
+  // Rule config is merged from .markdownlint.jsonc automatically.
+  // This file defines which files are linted.
+  "globs": ["**/*.md"],
+  "ignores": ["node_modules", "templates", ".git"]
+}

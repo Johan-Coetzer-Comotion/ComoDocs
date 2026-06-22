@@ -1,0 +1,17 @@
+{
+  // ComoDocs markdownlint config. See https://github.com/DavidAnson/markdownlint
+  "default": true,
+  // Prose wraps near 80 cols but tables, links, and code often exceed it.
+  "MD013": false,
+  // Allow inline HTML (used for skill/sync comments).
+  "MD033": false,
+  // Allow duplicate headings as long as they are not siblings.
+  "MD024": { "siblings_only": true },
+  // First line need not be a heading (frontmatter precedes it).
+  "MD041": false,
+  // Docs have both a frontmatter `title:` and an H1 heading; don't treat the
+  // frontmatter title as a second top-level heading.
+  "MD025": { "front_matter_title": "" },
+  // Ordered lists may use 1. 2. 3. style.
+  "MD029": { "style": "ordered" }
+}

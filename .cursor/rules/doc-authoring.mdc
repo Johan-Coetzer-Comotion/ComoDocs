@@ -1,0 +1,21 @@
+---
+description: Rules for creating or editing Markdown docs in ComoDocs
+globs: ["docs/**/*.md", "templates/**/*.md", "meta/**/*.md"]
+alwaysApply: false
+---
+
+# Authoring docs in ComoDocs
+
+When creating or editing a document:
+
+1. Pick the type and location using `meta/taxonomy.md`.
+2. Scaffold from `templates/` or run `./scripts/new-doc.sh <type> <path>`.
+3. Begin with the YAML frontmatter defined in `meta/style-guide.md`
+   (`title`, `description`, `tags`, `tools`, `status`, `owner`, `last_reviewed`).
+   `SKILL.md` files use the `name` + `description` skill frontmatter instead.
+4. Write one focused topic; lead with the answer; use relative links only.
+5. Update `INDEX.md` for new top-level docs.
+6. Run `scripts/sync.sh` if you changed a skill or mirrored ruleset.
+7. Ensure markdownlint and frontmatter validation pass.
+
+Follow the full rule set in `docs/rulesets/markdown-authoring.md`.

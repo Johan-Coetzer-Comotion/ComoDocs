@@ -1,0 +1,16 @@
+{
+  "name": "comodocs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centralized, version-controlled AI knowledge base (docs as code / LLM second brain).",
+  "scripts": {
+    "lint": "markdownlint-cli2",
+    "lint:fix": "markdownlint-cli2 --fix",
+    "check:frontmatter": "./scripts/validate-frontmatter.sh",
+    "new-doc": "./scripts/new-doc.sh",
+    "sync": "./scripts/sync.sh"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.14.0"
+  }
+}

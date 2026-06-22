@@ -1,0 +1,23 @@
+---
+description: How to use the ComoDocs knowledge base in this repository
+globs:
+alwaysApply: true
+---
+
+# ComoDocs knowledge base
+
+This repository is a docs-as-code knowledge base (an LLM "second brain") shared
+across Cursor, Claude Code, Claude Desktop, and Vercel. The canonical source of
+truth is the `docs/` directory.
+
+- Start from `INDEX.md` to discover what exists.
+- Read `AGENTS.md` for full cross-tool instructions.
+- Per-software docs are under `docs/tools/<software>/`.
+- Reusable rule sets are under `docs/rulesets/`; skills under `docs/skills/`.
+
+Rules:
+
+- Edit sources in `docs/`, never the synced copies in `.cursor/` or `.claude/`.
+- Skills live canonically in `docs/skills/`; `scripts/sync.sh` mirrors them into
+  `.claude/skills/`.
+- When citing knowledge, prefer the most specific doc and link it relatively.
