@@ -22,6 +22,7 @@ Per-software documentation lives under [`docs/tools/`](docs/tools/).
 
 - [Cursor](docs/tools/cursor/) — [Quickstart](docs/tools/cursor/quickstart.md)
 - [Claude Code](docs/tools/claude-code/) — [Quickstart](docs/tools/claude-code/quickstart.md)
+- [Claude CLI](docs/tools/claude-cli/) — [Quickstart](docs/tools/claude-cli/quickstart.md)
 - [Claude Desktop](docs/tools/claude-desktop/) — [Set up as Project knowledge](docs/tools/claude-desktop/setup-as-project-knowledge.md)
 - [Vercel](docs/tools/vercel/) — [Quickstart](docs/tools/vercel/quickstart.md)
 

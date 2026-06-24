@@ -27,7 +27,7 @@ rules, see the [style guide](../../meta/style-guide.md).
 
 ### `tools` vocabulary
 
-`cursor`, `claude-code`, `claude-desktop`, `vercel`, `all`.
+`cursor`, `claude-code`, `claude-cli`, `claude-desktop`, `vercel`, `all`.
 
 Add new values to [taxonomy](../../meta/taxonomy.md) before using them.
 
