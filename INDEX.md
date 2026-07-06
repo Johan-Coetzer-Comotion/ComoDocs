@@ -31,6 +31,9 @@ Per-software documentation lives under [`docs/tools/`](docs/tools/).
 Cross-cutting how-tos in [`docs/guides/`](docs/guides/).
 
 - [Add a doc to the knowledge base](docs/guides/add-a-doc.md)
+- [Getting started with Next.js](docs/guides/next-js-getting-started.md)
+- [Getting started with Vercel](docs/guides/vercel-getting-started.md)
+- [Getting started with Supabase](docs/guides/supabase-getting-started.md)
 
 ## Rule sets
 

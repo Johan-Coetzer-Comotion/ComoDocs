@@ -45,7 +45,8 @@ flowchart TD
 
 Use these canonical values in the `tools:` frontmatter field:
 
-`cursor`, `claude-code`, `claude-cli`, `claude-desktop`, `vercel`, `all`.
+`cursor`, `claude-code`, `claude-cli`, `claude-desktop`, `vercel`, `next.js`,
+`supabase`, `github`, `typescript`, `all`.
 
 Add a new value here before using it, so the vocabulary stays controlled.
 
