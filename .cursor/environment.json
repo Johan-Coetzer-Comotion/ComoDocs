@@ -1,0 +1,4 @@
+{
+  "name": "ComoDocs",
+  "install": "npm ci"
+}
